@@ -25,3 +25,4 @@ Aplicación de escritorio en Windows Forms (`frmPrestamos`) para registrar el pr
 
 ## Capturas
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 173502" src="https://github.com/user-attachments/assets/9c11f017-6a7e-4516-9faf-1822b7260ff8" />
